@@ -1,0 +1,113 @@
+ <header>
+    <img src="" id="header-img">
+    <h1>Anything anytime every dish you want</h1>
+    <nav>
+      <h3><a href="#menu">Menu</a></h3>
+      <h3><a href="#place_your_order">Your order</a></h3>
+    </nav>
+  </header>
+  <main>
+    <section >
+      <h2 id="menu">Menu</h2>
+      <article class="pizza-class">
+        <figure class="pizza-img">
+          <img src="https://images.pexels.com/photos/2619970/pexels-photo-2619970.jpeg?auto=compress&cs=tinysrgb&w=600">
+          <figcaption>Pizza</figcaption>
+        </figure>
+        <p class="pizza-paragraph">a dish of Italian origin, consisting of a flat round base of dough baked with a topping of tomatoes and cheese, typically with added meat, fish, or vegetables. only at <i>Rs. 549</i></p>
+      </article>
+      <br>
+      <article>
+        <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=600">
+        <h3>Burger</h3>
+        <p>A burger is a patty of ground beef grilled and placed between two halves of a bun. Slices of raw onion, lettuce, bacon, mayonnaise, and other ingredients add flavor.only at <i>Rs. 330</i></p>
+      </article>
+      <br>
+      <article>
+        <img src="https://images.pexels.com/photos/3926123/pexels-photo-3926123.jpeg?auto=compress&cs=tinysrgb&w=600">
+        <h3>momo</h3>
+        <p>Momos are a type of steamed filled dumpling in Tibetan and Nepali cuisine that is also popular in neighbouring Bhutan and India. only at <i>Rs. 140</i></p>
+      </article>
+    </section>
+    <br><br>
+<!----------------------------- starting of your order from here------------------------------------------->   
+<h2 id="place_your_order">Place your order</h2> 
+    <section id="er" class="flex-container" >
+      
+      <form>
+        <article id="pizza_order_form" class="right-next">
+          <label>pizza:</label> <input type="number" min="0"><br><br>
+        <label> sides of pizza:
+          <br><br>
+          <label> zucchini salad<input type="radio" name="checking pizza sides">
+          <label> tomato confit<input type="radio" name="checking pizza sides">
+          <label>air fry green beens<input type="radio" name="checking pizza sides">
+          <label>italian salsa verde<input type="radio" name="checking pizza sides">
+          <label>No sides<input type="radio" name="checking">
+          <br><br>
+
+        <label> add-ons of pizza: 
+          <br><br>
+          <label>potato<input type="radio" name="checking pizza add-ons">
+          <label> sausage<input type="radio" name="checking pizza add-ons">
+          <label>mushroom<input type="radio" name="checking pizza add-ons">
+          <label>no add-ons<input type="radio" name="checking pizza add-ons">
+        </article>
+        
+          <br><br><br>
+<!---------------------------------------------------------------------------------------->
+        <article id="burger_oreder_form" class="right-next">
+          <label>burger:</label> <input type="number" min="0"><br><br>
+        <label> sides of burger:
+          <br><br>
+          <label> crispy baked onion rings<input type="radio" name="checking burger sides">
+          <label> three-papper cloes<input type="radio" name="checking burger sides">
+          <label>air fry green beens<input type="radio" name="checking burger sides">
+          <label>potato chips<input type="radio" name="checking burger sides">
+          <label>No sides<input type="radio" name="checking burger sides">
+          <br><br>
+
+        <label> add-ons of burger: 
+          <br><br>
+          <label>fried eggs<input type="radio" name="checking burger add-ons">
+          <label> sausage<input type="radio" name="checking burger add-ons">
+          <label>bacon<input type="radio" name="checking burger add-ons">
+          <label>no add-ons<input type="radio" name="checking burger add-ons">
+        </article>
+        
+          <br><br><br>
+
+<!----------------------------------------------------------------------------------------->  
+        <article id="momo_order_form" >
+            <label>momo:</label> <input type="number" min="0"><br><br>
+              <label> sides of momo:
+                <br><br>
+                  <label> broccoli<input type="radio" name="checking">
+                  <label> chicken noodle soup<input type="radio" name="checking momo sides">
+                  <label>air fry green beens<input type="radio" name="checking momo sides">
+                  <label>fried rice<input type="radio" name="checking momo sides">
+                  <label>No sides<input type="radio" name="checking momo sides">
+                <br><br>
+
+              <label> add-ons of momo: 
+                <br><br>
+                  <label>green chutney<input type="radio" name="checking momo add-ons">
+                  <label> sausage<input type="radio" name="checking momo add-ons">
+                  <label>mayonnaise<input type="radio" name="checking momo add-ons">
+                  <label>no add-ons<input type="radio" name="checking momo add-ons">
+        </article>        
+        
+          <br><br><br>
+    </section>
+     
+ <!------------------------------------------------------------------------>  
+        <label>special request:
+        <br>
+        <textarea rows="8" cols="45" maxlength="250">YOU CAN PUT YOUR SPECIAL REQUEST HERE!!!</textarea><br><br>
+        <label>GoTo Checkout: <input type="submit">
+      </form>
+    
+  </main>
+  <footer>
+    <p>made with love by Showmaker Tm</p>
+  </footer>
